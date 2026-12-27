@@ -1,5 +1,7 @@
 {
   "search": {
     "ch-01-introduction-to-atoms-and-light": true
-  }
+  },
+  "maxWebBytes": 29000000,
+  "maxExportBytes": 1000000
 }

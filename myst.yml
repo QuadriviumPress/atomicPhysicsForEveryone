@@ -72,5 +72,7 @@ site:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-031-69507-0
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/atomicPhysicsForEveryone/blob/main/SOURCES.md
