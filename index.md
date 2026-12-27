@@ -14,9 +14,11 @@ isotope shifts and nuclear forces, and the Standard Model of particle
 physics — with learning goals, worked examples, and end-of-chapter
 problems.
 
-This is a faithful MyST Markdown conversion of the printed book: all
-equations are live LaTeX, all figures are the original book artwork, and
-chapter references and appendices are included.
+## Start reading
+
+Begin with [Introduction to Atoms and Light](chapters/ch-01-introduction-to-atoms-and-light.md).
+Read the learning goals first. After each chapter, try the Problems and
+return to the goals to see which ideas you can explain in your own words.
 
 ## Contents
 

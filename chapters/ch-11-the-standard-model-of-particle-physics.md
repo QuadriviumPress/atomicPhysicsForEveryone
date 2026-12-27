@@ -5,6 +5,8 @@ label: ch-11
 doi: 10.1007/978-3-031-69507-0_11
 ---
 
+[Problems](#sec-11-7)
+
 ## Abstract
 
 In this chapter, we explore the fascinating world of particle physics and the Standard Model of Particle Physics. We discuss the constraints of the Schrödinger equation and the necessity of quantum field theory, introducing key concepts like antimatter, vacuum fluctuations, and Feynman diagrams. The chapter details the fundamental particles and forces in the Standard Model and highlights unresolved questions, such as dark matter, dark energy, and the integration of gravity. Additionally, we examine the role of virtual particles and the impact of vacuum fluctuations on our understanding of particle interactions. We aim to provide a comprehensive overview of the current state of particle physics and the exciting challenges that lie ahead.

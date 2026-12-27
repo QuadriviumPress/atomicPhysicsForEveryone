@@ -5,6 +5,8 @@ label: ch-6
 doi: 10.1007/978-3-031-69507-0_6
 ---
 
+[Problems](#review-06-problems)
+
 ## Abstract
 
 In this chapter, we explore the differences between quantum mechanics and classical physics, focusing on three main ideas: compatible and incompatible observables, states of an observable, and the superposition of states. By examining these concepts, you will gain insight into how measurements impact quantum mechanical systems and the ideas behind the uncertainty principle.
@@ -315,6 +317,7 @@ A reflection from Will: This was a really hard chapter for me to write![^6] Ther
 \text{questions + repetition + critical thinking = mastery}
 ```
 
+(review-06-problems)=
 ## Problems
 
 ```{exercise}

@@ -5,6 +5,8 @@ label: ch-3
 doi: 10.1007/978-3-031-69507-0_3
 ---
 
+[Problems](#sec-3-7)
+
 ## Abstract
 
 In this chapter, we consider the factors that lead to complexity in atomic lines. We will learn that all spectral lines have a fundamental (natural) width and exist as a spread of frequencies rather than a single frequency. The width of atomic lines can also be affected by external factors such as pressure and laser power. This will be related to what we observe when probing an atom with a laser. In addition, we will learn about how this fundamental width is related to the lifetime of a state, how many photons per second an atom can absorb from a laser, and the two major types of experimental plots known as absorption plots and transmission plots.

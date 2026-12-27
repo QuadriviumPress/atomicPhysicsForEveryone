@@ -5,6 +5,8 @@ label: ch-1
 doi: 10.1007/978-3-031-69507-0_1
 ---
 
+[Problems](#review-01-problems)
+
 ## Abstract
 
 In this chapter, we explore the nature of light and atoms, focusing on their dual nature as both particles and waves. We examine why atoms have discrete energy levels and how only certain frequencies of light can excite electrons within these atoms. Through this exploration, we will understand the relationship between light’s frequency, wavelength, and photon energy. We also explore key concepts such as wave interference and the historical experiments that shaped our understanding of quantum mechanics. Most importantly, this chapter emphasizes the scientific method, encouraging continual questioning of ideas, understanding, theories, and results to uncover the fundamental nature of the universe.
@@ -328,6 +330,7 @@ In the lab, we use half-waveplates and polarizing beam splitters to split a sing
 
 Don’t be afraid to ask questions. Don’t be worried about asking for clarification. Don’t expect to remember or understand every single concept the first time you read or hear about it. Mastery is not a short journey. Developing critical thinking skills is not a 5 minute activity that you figure out after watching a 3 minute YouTube video. Practice deep learning, keep a growth mindset, and, most importantly, have fun!
 
+(review-01-problems)=
 ## Problems
 
 ```{exercise}

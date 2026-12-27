@@ -5,6 +5,8 @@ label: ch-7
 doi: 10.1007/978-3-031-69507-0_7
 ---
 
+[Problems](#review-07-problems)
+
 ## Abstract
 
 In this chapter, we explore angular momentum, a key concept in quantum mechanics and atomic physics. We cover the quantization of angular momentum, the role of quantum numbers, and their impact on atomic states. We will learn about the different types of angular momentum, the states representing these types of angular momentum, and how angular momenta are added together in quantum mechanics. The chapter also examines the compatibility of different observables, such as the magnitude and components of angular momentum, and the impact of measurements on quantum states.
@@ -392,6 +394,7 @@ The solutions are below the crossword.
 - (b) We would measure either $-\hbar$, 0, or $\hbar$ with different probabilities. We would need advanced math to calculate those probabilities, so I will just emphasize that we will not measure a definite value for the z-component of the electron’s orbital angular momentum. After the measurement, the system will no longer be in the state $|{2~1~\frac {1}{2}~\frac {3}{2}\,\text{-}\frac {1}{2}}\rangle$, but a superposition of energy states. If we now went back and measured *j*, we might get $j=1/2$ or $j=3/2$ with hard to calculate probabilities.
 :::
 
+(review-07-problems)=
 ## 7.8 Problems
 
 ```{exercise}

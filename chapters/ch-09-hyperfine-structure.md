@@ -5,6 +5,8 @@ label: ch-9
 doi: 10.1007/978-3-031-69507-0_9
 ---
 
+[Problems](#sec-9-8)
+
 ## Abstract
 
 In this chapter, we explore hyperfine structure, which occurs in atoms with a nucleus that has angular momentum. We will discuss the theoretical framework, including key equations for calculating hyperfine energy shifts, and apply this knowledge through practical examples involving cesium, europium, and oxygen. This chapter aims to provide a comprehensive understanding of hyperfine structure and its significance in atomic physics.

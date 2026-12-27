@@ -5,6 +5,8 @@ label: ch-2
 doi: 10.1007/978-3-031-69507-0_2
 ---
 
+[Problems](#review-02-problems)
+
 ## Abstract
 
 In this chapter, we explore how light from sources such as the sun or a lamp can be dispersed into its spectral components. We discuss various dispersive elements, including gratings and prisms, and the phenomena of refraction and diffraction that allow these elements to spatially separate light. The chapter explores blackbody radiation and the historical significance of the ultraviolet catastrophe. Additionally, we introduce the concepts of absorption and emission lines, which provide insights into atomic and molecular energy levels.
@@ -234,6 +236,7 @@ Cons:
 
 For high precision spectroscopy, most spectroscopy groups use a laser to study a single transition instead of collecting light from many transitions at once. As we will find in [](#ch-4), having atoms moving around (i.e., a hot gas) is a bad thing if we want to measure something like the energy difference between two energy states to really high precision. Clever physicists developed a neat technique to still use hot atoms to measure properties to high precision, which is the topic of [](#ch-5), but we need multiple lasers to do so.
 
+(review-02-problems)=
 ## Problems
 
 ```{exercise}
