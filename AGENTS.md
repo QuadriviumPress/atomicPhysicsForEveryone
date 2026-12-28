@@ -17,7 +17,7 @@ npm run check
 
 ## Intentional differences
 
-- `verify` runs `python3 scripts/verify_book.py`.
+- `verify` runs `myst-tools verify` and `myst-tools structure`.
 - Chapters live in `chapters/`.
 
 ## Presentation gap
