@@ -187,7 +187,7 @@ For the system we are exploring, building the energy state from a superposition 
 Now that we have explored the concept of superposition, letâ€™s build a more realistic position state, similar to the top right graph in Fig. [](#fig-6-3), from the energy states. Figure [](#fig-6-6) shows the mathematical results needed to construct that position state from the energy basis set. As you can see, we needed at least twice as many energy states to get a good approximation for a position state. Despite needing many more energy states to accurately reconstruct a single position state, the result remains the same: if the quantum mechanical system were in that position state and we measured its energy, we could get many different answers with probabilities given by the squared amplitudes.
 ```{figure} ../images/ch-06/541577_1_En_6_Fig6_HTML.png
 :label: fig-6-6
-:alt: Constructing the position state from the middle picture in Figure [](#fig-6-3). We need over 400 energy states to build this one state! Notice the position state in blue is noticeably taller than the reconstructed states even when we use the first 200 energy states. The position state is still a bit taller even with 400 energy states!
+:alt: Constructing the position state from the middle picture in Figure 6.3. We need over 400 energy states to build this one state! Notice the position state in blue is noticeably taller than the reconstructed states even when we use the first 200 energy states. The position state is still a bit taller even with 400 energy states!
 
 Constructing the position state from the middle picture in Figure [](#fig-6-3). We need over 400 energy states to build this one state! Notice the position state in blue is noticeably taller than the reconstructed states even when we use the first 200 energy states. The position state is still a bit taller even with 400 energy states!
 
@@ -218,7 +218,7 @@ States and superposition of states are core concepts in quantum mechanics. Letâ€
   ```{math}
   :label: eq-6-4
 
-  \psi_{\beta,137}=A_{\alpha,1} \psi_{\alpha,1}+A_{\alpha,2} \psi_{\alpha,3}+A_{\alpha,3} \psi_{\alpha,3}+...
+  \psi_{\beta,137}=A_{\alpha,1} \psi_{\alpha,1}+A_{\alpha,2} \psi_{\alpha,2}+A_{\alpha,3} \psi_{\alpha,3}+...
   ```
 
 - The squares of the amplitudes in the above equations tell us the probability, upon measurement, we will find the system in that state with the value associated with that state. For example, if the system was in state $\psi _{\beta ,137}$ with value $\beta _{137}$ and we measured $\alpha$, the probability the system is now in a particular state of $\alpha$, say state $\psi _{\alpha ,3}$ with value $\alpha _3$, is the amplitude squared, $A_{\alpha ,3}^2$.

@@ -83,7 +83,7 @@ But, Eq. [](#eq-11-3) tells us that $\Gamma \tau = 1$, so we find
 This is really neat! We now know why a spectral feature has a width and an excited state has a lifetime: time and energy are incompatible observables. While that was fun, you might be thinking, “Why is this in Chap. [](#ch-11), a chapter devoted to the issues and problems in quantum mechanics?” We will need it in Sect. [](#sec-11-4-2) to understand something called vacuum fluctuations. But first, we need to discuss one more concept: **antimatter**.
 ```{figure} ../images/ch-11/541577_1_En_11_Fig1_HTML.png
 :label: fig-11-1
-:alt: An electron in an excited state decays with a characteristic lifetime tau. That lifetime is related to the linewidth of the excited state by Eq. [](#eq-11-3). If tau is small, Gamma is large. Conversely, if tau is large, Gamma is small
+:alt: An electron in an excited state decays with a characteristic lifetime tau. That lifetime is related to the linewidth of the excited state by Eq. 11.3. If tau is small, Gamma is large. Conversely, if tau is large, Gamma is small
 
 An electron in an excited state decays with a characteristic lifetime $\tau$. That lifetime is related to the linewidth of the excited state by Eq. [](#eq-11-3). If $\tau$ is small, $\Gamma$ is large. Conversely, if $\tau$ is large, $\Gamma$ is small
 

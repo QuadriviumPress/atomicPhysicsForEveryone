@@ -25,7 +25,7 @@ By the end of this chapter, you should be able to understand:
 **Saturated absorption spectroscopy** is a really neat spectroscopy trick used on a vapor cell with hot atoms that creates a transmission plot with only spectral features from the atoms that are moving perpendicular to the laser ($v_{\parallel }=0$). Reread that sentence! It is really quite amazing. Suppose the atoms are at 400 K. We know that if we use a single laser beam, we would expect to see a Doppler broadened spectrum from these atoms that is Gaussian in shape. Saturated absorption spectroscopy uses two laser beams, resulting in a small Lorentzian feature on top of the Gaussian shape, as shown in Fig. [](#fig-5-1). The small Lorentzian feature comes only from those atoms that have zero speed in the direction of the laser.[^1]
 ```{figure} ../images/ch-05/541577_1_En_5_Fig1_HTML.png
 :label: fig-5-1
-:alt: An illustrative example showing the transmission plots for a two-level atom. On the left is the Doppler profile we learned about in Chap. [](#ch-4). On the right is the transmission plot for a saturated absorption setup
+:alt: An illustrative example showing the transmission plots for a two-level atom. On the left is the Doppler profile we learned about in Chap. 4. On the right is the transmission plot for a saturated absorption setup
 
 An illustrative example showing the transmission plots for a two-level atom. On the left is the Doppler profile we learned about in Chap. [](#ch-4). On the right is the transmission plot for a saturated absorption setup
 

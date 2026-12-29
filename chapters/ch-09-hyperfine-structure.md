@@ -197,7 +197,7 @@ For many learners, the signs of the shifts can be confusing, so let’s explore 
 Figure [](#fig-9-4) shows a spectrum from a paper we published in 2018,[^3] in which we performed saturated absorption spectroscopy on cesium-133. Cesium-133 has a nuclear spin quantum number of $I=7/2$. The first five shells of cesium are completely filled, leaving a single electron in the 6s subshell. The ground state has the term symbol ${ }^{2}\text{S}_{1/2}$ while the excited state has a term symbol ${ }^{2}\text{P}_{3/2}$. So, the ground state has two hyperfine levels, $F=3$ and $F=4$, while the excited state has four hyperfine levels, $F'=$ 2, 3, 4, and 5. The $F=3$ and $F=4$ ground hyperfine levels are well separated from each other ($\sim$9.192 GHz), which is much larger than the Doppler width for transitions from either state. Therefore, we will not have any $\Lambda$ crossovers despite having two lower states.
 ```{figure} ../images/ch-09/541577_1_En_9_Fig4_HTML.png
 :label: fig-9-4
-:alt: Experimental spectroscopic results of the transition in neutral cesium-133. This is an experimental result from my research group, see reference [1]. A simplified Grotrian diagram for the transition can be found in Fig. [](#fig-5-12)
+:alt: Experimental spectroscopic results of the transition in neutral cesium-133. This is an experimental result from my research group, see reference [1]. A simplified Grotrian diagram for the transition can be found in Fig. 5.12
 
 Experimental spectroscopic results of the transition in neutral cesium-133. This is an experimental result from my research group, see reference [1]. A simplified Grotrian diagram for the transition can be found in Fig. [](#fig-5-12)
 
@@ -288,7 +288,7 @@ Let’s find $I_r$ for all three real transitions in the cesium-133 example we h
 From this math we see that the $F=4 \rightarrow F'=5$ is the largest transition. Using this largest transition as the reference, we can compare the size of the other two transitions to it. The $F=4 \rightarrow F'=4$ transition, which is the peak around 5 MHz in Fig. [](#fig-9-5), is $\frac {21/16}{11/4}=\frac {21}{44}=0.47$ times smaller than the $F=4 \rightarrow F'=5$ transition. Finally, the $F=4 \rightarrow F'=3$ transition is $\frac {7/16}{11/4}=\frac {7}{44}=0.16$ times smaller than the $F=4 \rightarrow F'=5$ transition. If you look at the amplitudes of the real transitions, you’ll see that these estimates are pretty close to what was measured experimentally.
 ```{figure} ../images/ch-09/541577_1_En_9_Fig5_HTML.png
 :label: fig-9-5
-:alt: Experimental spectroscopic results of the transition in neutral cesium-133. This is an experimental result from my research group. A simplified Grotrian diagram for the transition can be found in Fig. [](#fig-5-12)
+:alt: Experimental spectroscopic results of the transition in neutral cesium-133. This is an experimental result from my research group. A simplified Grotrian diagram for the transition can be found in Fig. 5.12
 
 Experimental spectroscopic results of the transition in neutral cesium-133. This is an experimental result from my research group. A simplified Grotrian diagram for the transition can be found in Fig. [](#fig-5-12)
 
