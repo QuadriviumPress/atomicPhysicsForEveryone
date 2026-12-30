@@ -26,6 +26,13 @@ return to the goals to see which ideas you can explain in your own words.
 :context: project
 :::
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Attribution
 
 © The Author(s) 2025. This book is licensed under the
