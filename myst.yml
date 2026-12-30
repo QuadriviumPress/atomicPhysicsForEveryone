@@ -28,6 +28,9 @@ project:
   license: CC-BY-4.0
   open_access: true
   github: QuadriviumPress/atomicPhysicsForEveryone
+  abbreviations:
+    FWHM: full width at half maximum
+    SI: International System of Units
   toc:
     - file: index.md
     - title: Part I — Atom-Light Interactions
@@ -55,6 +58,7 @@ project:
 site:
   title: Atomic Physics for Everyone
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
