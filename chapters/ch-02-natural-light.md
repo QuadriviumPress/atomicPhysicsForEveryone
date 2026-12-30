@@ -37,7 +37,7 @@ By the end of this chapter, you should be able to understand:
 - **Diffraction:** when waves bend around the corners of an obstacle.
 
 A spectrometer only needs two items: a dispersive element and a screen. A dispersive element is anything that takes light and spatially separates it into its spectral components. A common dispersive element is a prism, as shown in [](#fig-2-1), which works due to refraction. If you send white light into a dispersive prism, you will see a rainbow exiting because each spectral component refracts at a different angle. For a prism, the smaller the wavelength of light, the larger the refraction angle. So, blue light ($\lambda _{\text{b}} =$ 400–490 nm) refracts at a larger angle than red light ($\lambda _{\text{r}} =$ 620–750 nm). If you calibrate the prism so that you know at what angle each wavelength refracts, you can send in an unknown wavelength, measure the angle of refraction, and use math to determine the wavelength of the light. You can also send in light from, for example, a hydrogen lamp and see what wavelengths or spectral components are in that light. Knowing how each wavelength refracts allows you to determine what wavelengths make up the hydrogen lamp spectrum.
-```{figure} ../images/ch-02/541577_1_En_2_Fig1_HTML.jpg
+```{figure} ../images/ch-02/541577_1_En_2_Fig1_HTML.avif
 :label: fig-2-1
 :alt: A dispersive prism takes white light, which enters the prism from the left, and makes a rainbow. Each wavelength is refracted at a different angle. The white light source I used to make this picture is a tungsten lamp
 
@@ -204,7 +204,7 @@ This leads to one method of performing spectroscopy with a spectrometer. You tak
 ## 2.3 Discharge Lamps
 
 Another method of spectroscopy using a spectrometer is to point the spectrometer at a lamp filled with an element. [](#fig-2-6) shows the spectrum of a helium discharge lamp collected using a commercial spectrometer. The spectrum is not continuous like that of a blackbody. Instead, we observe individual spikes at very specific wavelengths. And, we already know the source of these spikes! Atoms have energy levels, and the atoms will only absorb and emit at specific wavelengths. Filling a lamp with a specific element, or the combination of a few elements, and collecting the emitted light with a spectrometer was the most common form of spectroscopy before the invention of the laser. After the spectrum was collected, physicists had to be very clever to back out the energy levels from all of those lines.
-```{figure} ../images/ch-02/541577_1_En_2_Fig6_HTML.jpg
+```{figure} ../images/ch-02/541577_1_En_2_Fig6_HTML.avif
 :label: fig-2-6
 :alt: Spectrum collected from a helium discharge lamp collected using a spectrometer with an accuracy of 0.5 nm
 

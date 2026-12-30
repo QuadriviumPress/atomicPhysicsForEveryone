@@ -19,11 +19,15 @@ npm run start
 npm run build
 npm run verify
 npm run check
+npm run build:pdf
+npm run build:docx
 ```
 
 `npm run check` is the production-equivalent verification and HTML build.
 
 ## Intentional differences
+
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
 
 - `verify` runs `myst-tools verify` and `myst-tools structure`.
 - Chapters live in `chapters/`.

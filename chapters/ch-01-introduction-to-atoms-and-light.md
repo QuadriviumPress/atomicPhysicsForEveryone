@@ -51,7 +51,7 @@ This book aims to teach **quantum mechanics**, atomic physics, and **spectroscop
 Atomic physicists try to reach this goal by starting with a simple system and building up complexity over time. One of our simplest systems is a single electron orbiting a single proton, also known as a hydrogen atom. More complicated systems include helium (2 electrons and 2 protons), lithium (3 electrons and 3 protons), neodymium (60 electrons and 60 protons), europium (63 electrons and 63 protons), and californium (98 electrons and 98 protons). Other fields of physics start with complicated systems and either “build up” or “build down” in complexity. For example, condensed matter physics, which includes subfields like superconductivity, has incredibly complex systems!
 
 [](#fig-1-1) is a flowchart for how I like to explain how we, as scientists, try to understand something. For atomic physicists, our goal is to try to understand the world of the super small. We start with a simple system, for example the hydrogen atom. Next, we use theory that is based on previous knowledge to make a prediction. If the theory is good, the prediction should be confirmed by experiment. Once experimentalists make their first measurement, they start to improve the experimental setup to measure things better and better. While the experimentalists are improving their setup, the theorists are also improving their models. This process continues over and over and over until we, as a community, conclude that (1) the model is doing a really good job predicting the simple system, and (2) we run out of ways to make the experiment or theory more precise. If, after all that time stuck in that loop, we find that experiment and theory agree, we give out high fives and conclude we understand this simple system. If theory and experiment start to deviate from each other, physicists start to get excited because there is something we don’t understand.
-```{figure} ../images/ch-01/541577_1_En_1_Fig1_HTML.jpg
+```{figure} ../images/ch-01/541577_1_En_1_Fig1_HTML.avif
 :label: fig-1-1
 :alt: A flowchart for trying to understand something. This is a version of the scientific method showing the interplay between experiment and theory
 
@@ -92,7 +92,7 @@ A double-slit experiment where the electrons behave like little sticky balls. In
 ```
 
 Before we get to the real experimental results, we need to define some important terms and explore the concept of **wave interference**. Below are three important definitions about waves. [](#fig-1-4) is a visual representation of two of those definitions: wavelength and frequency.
-```{figure} ../images/ch-01/541577_1_En_1_Fig4_HTML.jpg
+```{figure} ../images/ch-01/541577_1_En_1_Fig4_HTML.avif
 :label: fig-1-4
 :alt: A visual description of wavelength and frequency. Wavelength is the distance between two “like” points on the wave, for example the distance between two adjacent peaks or two adjacent troughs. If the wave is moving towards the right, frequency is how many peaks pass through the dashed line every second. If both waves are moving with the same speed, the upper wave has a higher frequency than the lower wave since more peaks pass the dashed line in 1 second
 
@@ -144,7 +144,7 @@ You will find that your hand has to move up and down with a very specific freque
 **Back to the Double-Slit Experiment**
 
 Ok, let’s run a different experiment. Instead of little, sticky balls, let’s send a wave towards the screens, as shown in [](#fig-1-8). Panel A shows the wave traveling towards the slits. The vertical lines are supposed to indicate the peaks of the wave. The troughs are halfway between each peak, so you are visualizing the wavelength of the wave. Panel B shows the wave as it passes through the slits. The straight wave turns into two arc waves, one coming from each slit. The arc waves are basically half circles with the center of the circle at the slit. I changed the color of one of the circular waves to better visualize the evolution of each wave. The two circular waves interfere with each other on the screen. Places where peaks of the waves overlap, indicated by the black lines between the slits and the screen, are where the two circular waves constructively interfere. Halfway between the points of constructive interference are points of perfect destructive interference. Panel C shows what we see on the screen. The bright parts are where the two waves constructively interfere. The dark parts are where the two waves destructively interfere. At the very center of the dark parts, the waves are 100% destructively interfering.
-```{figure} ../images/ch-01/541577_1_En_1_Fig8_HTML.jpg
+```{figure} ../images/ch-01/541577_1_En_1_Fig8_HTML.avif
 :label: fig-1-8
 :alt: A double-slit experiment using waves
 
@@ -154,7 +154,7 @@ A double-slit experiment using waves
 ```
 
 Now, let’s do the experiment with electrons! Real experimental results can be seen in [](#fig-1-9). The electron behaves like a wave! There is actually a lot more to the double-slit experiment, but we aren’t going to go into any more detail in this book. You will learn much more about it if you take a Modern Physics class. The really important thing we need to conceptually understand is that the electron has wavelike behavior. This is incredibly important information for us because an electron that is orbiting a nucleus is *not* like the moon orbiting the earth, which is depicted in [](#fig-1-2). Experiments show that electrons behave like waves.
-```{figure} ../images/ch-01/541577_1_En_1_Fig9_HTML.jpg
+```{figure} ../images/ch-01/541577_1_En_1_Fig9_HTML.avif
 :label: fig-1-9
 :alt: Experimental results of a double-slit experiment with electrons. Image Credit: Dr. Tonomura and Belsazar from Wikimedia Commons CC BY-SA 3.0
 

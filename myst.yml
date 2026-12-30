@@ -28,6 +28,68 @@ project:
   license: CC-BY-4.0
   open_access: true
   github: QuadriviumPress/atomicPhysicsForEveryone
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/atomic-physics-for-everyone.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/atomic-physics-for-everyone.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/atomic-physics-for-everyone.pdf
+      articles:
+        - title: "Part I \u2014 Atom-Light Interactions"
+          level: -1
+        - file: chapters/ch-01-introduction-to-atoms-and-light.md
+          level: 0
+        - file: chapters/ch-02-natural-light.md
+          level: 0
+        - file: chapters/ch-03-atoms-at-rest.md
+          level: 0
+        - file: chapters/ch-04-atoms-in-motion.md
+          level: 0
+        - file: chapters/ch-05-saturated-absorption-spectroscopy.md
+          level: 0
+        - title: "Part II \u2014 Digging Deeper: Quantum Mechanics and Beyond"
+          level: -1
+        - file: chapters/ch-06-quantum-mechanics-vs-classical-physics.md
+          level: 0
+        - file: chapters/ch-07-angular-momentum.md
+          level: 0
+        - file: chapters/ch-08-electronic-structure-and-atomic-notation.md
+          level: 0
+        - file: chapters/ch-09-hyperfine-structure.md
+          level: 0
+        - file: chapters/ch-10-isotope-shifts-radioactive-decay-and-the-nuclear-forces.md
+          level: 0
+        - file: chapters/ch-11-the-standard-model-of-particle-physics.md
+          level: 0
+        - title: "Appendices"
+          level: -1
+        - file: chapters/app-a-the-periodic-table.md
+          level: 0
+        - file: chapters/app-b-a-table-of-the-elements.md
+          level: 0
+        - file: chapters/app-c-transition-rules.md
+          level: 0
   abbreviations:
     FWHM: full width at half maximum
     SI: International System of Units
@@ -68,3 +130,10 @@ site:
   actions:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-031-69507-0
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/atomicPhysicsForEveryone/issues/new?labels=correction

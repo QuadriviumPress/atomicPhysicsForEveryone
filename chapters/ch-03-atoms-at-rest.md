@@ -64,7 +64,7 @@ A completely reasonable, but incorrect, guess for the transmission plot. For a t
 
 
 ```
-```{figure} ../images/ch-03/541577_1_En_3_Fig3_HTML.jpg
+```{figure} ../images/ch-03/541577_1_En_3_Fig3_HTML.avif
 :label: fig-3-3
 :alt: (a) A more accurate transmission plot for the thought experiment. (b) A picture of a laser beam whose frequency matches a resonance frequency near 459 nm (blue light) passing through a vapor cell of cesium atoms. As we scan the laser frequency from below the resonance frequency to above the resonance frequency, we visually see no glowing cylinder, followed by a glowing cylinder (resonance), followed by no glowing cylinder. On resonance, the transmission decreases as shown in (a) because the atoms take photons from the laser and re-emit them in all directions, and almost none of these re-emitted photons continue along their original path to the detector. Note that the transmission plot in (a) is a theory plot assuming that the atoms are at rest. In the vapor cell the atoms are not frozen in place. Chapter 4 will explore a transmission plot for atoms moving around
 

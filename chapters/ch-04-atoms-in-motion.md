@@ -27,7 +27,7 @@ By the end of this chapter, you should be able to understand:
 ## 4.1 The Doppler Effect
 
 The Doppler effect is likely a phenomenon you have encountered before. When an ambulance, police car, or racecar travels past you, the sound you hear changes pitch. This happens because the motion of the vehicle compresses or extends the sound waves. Figure [](#fig-4-1) shows the sound waves emitted by a stationary ambulance (left) and a moving ambulance (right). Let’s focus on the stationary ambulance. Imagine that you are standing in front of or behind the ambulance. The wavelength of the sound wave that hits your ear is the same for both scenarios, so you would hear the same pitch independent of where you are standing. Now, imagine the ambulance is moving. If you were standing in front of the ambulance (OK, maybe a bit to the side …we don’t want you to get hit, even in a thought experiment), the wavelength of the sound wave that reaches your ear is shorter compared to the stationary ambulance. If you were standing behind the moving ambulance, the wavelength is longer compared to the stationary ambulance. The formula that relates the frequency (pitch) that you hear to the wavelength should look really familiar. It is $v_{s}=f\lambda$, where $v_{s}$ is the speed of sound in air (replace $v_{s}$ with *c* and you have Eq. [](#eq-1-1) from p. 19). The apparent shift in frequency due to an object moving is known as the Doppler effect, named after Austrian physicist and mathematician Christian Doppler. It is a very important concept in spectroscopy.
-```{figure} ../images/ch-04/541577_1_En_4_Fig1_HTML.jpg
+```{figure} ../images/ch-04/541577_1_En_4_Fig1_HTML.avif
 :label: fig-4-1
 :alt: Left: An ambulance at rest emitting a sound wave from its siren. The wavelength (lambda_0) and frequency (f_0) of the sound wave is the same in all directions. Right: Now the ambulance is moving to the right. The sound wave in front of the ambulance is compressed, which means the perceived wavelength is smaller and the perceived frequency is larger (higher pitch). The sound wave behind the ambulance is expanded, which means the perceived wavelength is larger and the perceived frequency is smaller (lower pitch)
 
@@ -54,7 +54,7 @@ Specifically, in the absence of any broadening mechanism (like laser power), if 
 Frequency, energy, and wavelength are all the same quantity. Each of these parameters is related to the other parameters only by constants.
 
 Imagine a laser beam traveling to the right, as shown in Fig. [](#fig-4-2). Also imagine there are three atoms: atom 2 is traveling to the left, atom 1 is stationary, and atom 3 is traveling to the right. For this thought experiment, we will assume the speeds of atom 2 and atom 3 are the same, just in opposite directions.
-```{figure} ../images/ch-04/541577_1_En_4_Fig2_HTML.jpg
+```{figure} ../images/ch-04/541577_1_En_4_Fig2_HTML.avif
 :label: fig-4-2
 :alt: A simple experiment to explore how motion of atoms impacts the interactions between the atoms and laser light
 
@@ -128,7 +128,7 @@ Comparing Eqs. [](#eq-4-1) and [](#eq-4-3), we find the formula for the Doppler 
 ```
 
 **A Bit More About Velocity Components** The velocity component in the direction of the laser beam is an important, but sometimes confusing, idea when you first encounter it. So, let’s spend a bit more time thinking this idea through using Fig. [](#fig-4-3). In Fig. [](#fig-4-3)a, the first atom’s velocity is pointing directly towards the laser, so $v_{\parallel }<0$. For this atom, there is no perpendicular component of the atom’s velocity, $v_{\perp }=0$. If the laser was traveling towards the left, $v_{\parallel }>0$ for this atom because the sign of $v_{\parallel }$ only depends upon if the atom is moving towards or away from the laser beam.
-```{figure} ../images/ch-04/541577_1_En_4_Fig3_HTML.jpg
+```{figure} ../images/ch-04/541577_1_En_4_Fig3_HTML.avif
 :label: fig-4-3
 :alt: (**a**) Only the component of velocity in the direction of the laser beams results in a Doppler shift. The first two atoms have different velocities, but the same component in the direction of the laser, v_parallel. As such, they will experience the same Doppler shift. The third atom has a velocity component in the opposite direction, so it will have a different Doppler shift. The last atom is completely stationary. (**b**) All three of these atoms have no velocity component in the direction of the laser, so they all have zero Doppler shift
 
@@ -149,7 +149,7 @@ In high precision spectroscopy, we want to extract information from atoms that h
 ## 4.3 How the Velocity of an Atom Affects the Spectral Feature
 
 Let’s go back to a simplified picture where we have 3 atoms.
-```{figure} ../images/ch-04/541577_1_En_4_Figb_HTML.jpg
+```{figure} ../images/ch-04/541577_1_En_4_Figb_HTML.avif
 :alt: Three atoms at rest, moving toward the laser, or moving away at equal speed
 
 Three atoms at rest, moving toward the laser, or moving away at equal speed
