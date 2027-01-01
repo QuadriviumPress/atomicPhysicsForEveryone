@@ -20,6 +20,34 @@ Begin with [Introduction to Atoms and Light](chapters/ch-01-introduction-to-atom
 Read the learning goals first. After each chapter, try the Problems and
 return to the goals to see which ideas you can explain in your own words.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Why does white light spread into colors in a glass prism?
+:class: dropdown qp-review
+
+Glass bends different wavelengths by different amounts. The emerging rays separate into a spectrum because the refractive index varies with wavelength.
+
+[Review natural light](chapters/ch-02-natural-light.md)
+```
+
+```{admonition} Why does a dilute gas of excited atoms emit distinct lines?
+:class: dropdown qp-review
+
+Electrons can occupy discrete energy levels. Each emitted photon carries the energy difference between two allowed levels.
+
+[Review atoms at rest](chapters/ch-03-atoms-at-rest.md)
+```
+
+```{admonition} How does a gas moving toward you shift a visible emission line?
+:class: dropdown qp-review
+
+Successive wave crests arrive closer together. The observed frequency increases and the wavelength shifts toward the blue.
+
+[Review atoms in motion](chapters/ch-04-atoms-in-motion.md)
+```
+
 ## Contents
 
 :::{toc}

@@ -7,6 +7,12 @@ doi: 10.1007/978-3-031-69507-0_5
 
 [Problems](#sec-5-7)
 
+```{admonition} Why use counterpropagating beams in saturated absorption spectroscopy?
+:class: dropdown qp-review qp-chapter
+
+At line center both beams can address the same atoms with nearly zero axial velocity, revealing a narrow feature.
+```
+
 ## Abstract
 
 In this chapter, we explore the clever spectroscopy technique known as saturated absorption spectroscopy. This technique is used to remove Doppler profiles from spectroscopic signals. We will learn how saturated absorption spectroscopy works, including the roles of probe and pump beams, and the resulting spectral features. Additionally, we will examine the artifacts, specifically crossover features (*V*, $\Lambda$, and *X* crossovers), that may appear due to this technique and understand the conditions under which they occur. Practical examples using various atoms, advanced techniques for achieving crossover-free spectroscopy, and potential issues are also discussed.

@@ -7,6 +7,12 @@ doi: 10.1007/978-3-031-69507-0_8
 
 [Problems](#sec-8-6)
 
+```{admonition} What does the leading number in the orbital label 3p specify?
+:class: dropdown qp-review qp-chapter
+
+Three is the principal quantum number. The letter identifies orbital angular momentum.
+```
+
 ## Abstract
 
 In this chapter, we explore the fundamental principles governing the electronic structure of atoms and the notation used to describe it. We begin by examining energy level spacings across various elements, highlighting how the number of electrons influences the complexity of these levels. The Coulomb interaction and electron shell filling patterns are introduced as key factors determining atomic state energies. Through detailed discussions on electronic configurations and term symbols, we illustrate how angular momentum, both in individual electrons and in atoms as a whole, impacts energy states. We also discuss fine structure splitting and hyperfine structure splitting. By the end of this chapter, readers will have a comprehensive understanding of the labels used by atomic physicists for electronic levels in atoms. Additionally, we differentiate between fermions and bosons, emphasizing their roles and significance in atomic and nuclear physics.

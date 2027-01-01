@@ -7,6 +7,12 @@ doi: 10.1007/978-3-031-69507-0_10
 
 [Problems](#sec-10-7)
 
+```{admonition} Why can isotopes have slightly different transition frequencies despite identical nuclear charge?
+:class: dropdown qp-review qp-chapter
+
+Nuclear mass and charge distribution affect electronic energies slightly differently in each isotope.
+```
+
 ## Abstract
 
 In this chapter, we explore the nucleus, focusing on how the number of neutrons in a nucleus influences transition frequencies and the stability of atoms. We begin by examining the effect of neutrons on transition frequencies, then shift into detailed discussions of the nuclear forces and principles governing atomic stability and radioactive decay. Various modes of radioactive decay, including neutron and proton emission, $\alpha$ decay, spontaneous fission, $\beta ^-$ decay, $\beta ^+$ decay, and electron capture, are investigated, with an emphasis on the conditions under which each occurs. Additionally, we explore the nuclear shell model to understand the energetics behind different types of decays and the stability of isotopes.

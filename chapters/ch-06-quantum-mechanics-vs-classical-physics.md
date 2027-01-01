@@ -7,6 +7,12 @@ doi: 10.1007/978-3-031-69507-0_6
 
 [Problems](#review-06-problems)
 
+```{admonition} Can an electron in a stationary bound state have nonzero kinetic energy?
+:class: dropdown qp-review qp-chapter
+
+Yes. A time-independent probability density does not require zero momentum spread.
+```
+
 ## Abstract
 
 In this chapter, we explore the differences between quantum mechanics and classical physics, focusing on three main ideas: compatible and incompatible observables, states of an observable, and the superposition of states. By examining these concepts, you will gain insight into how measurements impact quantum mechanical systems and the ideas behind the uncertainty principle.

@@ -7,6 +7,12 @@ doi: 10.1007/978-3-031-69507-0_7
 
 [Problems](#review-07-problems)
 
+```{admonition} How many magnetic quantum numbers correspond to orbital angular momentum quantum number two?
+:class: dropdown qp-review qp-chapter
+
+Five. They run in integer steps from negative two through positive two.
+```
+
 ## Abstract
 
 In this chapter, we explore angular momentum, a key concept in quantum mechanics and atomic physics. We cover the quantization of angular momentum, the role of quantum numbers, and their impact on atomic states. We will learn about the different types of angular momentum, the states representing these types of angular momentum, and how angular momenta are added together in quantum mechanics. The chapter also examines the compatibility of different observables, such as the magnitude and components of angular momentum, and the impact of measurements on quantum states.
