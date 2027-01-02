@@ -5,7 +5,7 @@ label: ch-2
 doi: 10.1007/978-3-031-69507-0_2
 ---
 
-[Learning goals](#study-check-02-learning) · [Problems](#review-02-problems) · [Before you move on](#check-02)
+[Learning goals](#study-check-02-learning) · [Problems](#review-02-problems) · [Reading a spectral line](#worked-02) · [Before you move on](#check-02)
 
 ```{admonition} Does a prism create the frequencies in white light?
 :class: dropdown qp-review qp-chapter
@@ -387,6 +387,27 @@ Requires calculus.
 [^5]: Spectral radiant exitance is the radiant flux *emitted* by a surface per unit area per unit wavelength. Spectral irradiance is the radiant flux *received* by a surface per unit area per unit wavelength. You can think of spectral radiant exitance as what leaves the sun and spectral irradiance as what hits the earth.
 
 [^6]: In python, you can use the code scipy.optimize.fmin from the scipy library. The code only finds the minimum, so you would multiply the spectral radiant exitance formula by -1 first. In Mathematica, the function is FindMaximum.
+
+(worked-02)=
+## Reading a spectral line
+
+**Quick reference** — For a photon in vacuum, $E=hc/\lambda$ with $hc\approx1240$ eV nm.
+
+```{admonition} Worked example
+**Problem** — What energy gap produces a 620 nm emission line?
+
+**Strategy** — Match the energy lost by the atom to the energy of one photon.
+
+**Solution** — Divide 1240 eV nm by 620 nm to get 2.00 eV.
+
+**Check** — A 310 nm line would carry twice the energy, as a shorter wavelength requires.
+```
+
+```{warning} Common mistake
+The line gives a difference between levels. Many pairs of levels could have that spacing.
+```
+
+**Explore further** — See [photon energy and wavelength](https://quadriviumpress.com/opticsTextbook/basics/) in *Exploring Optics: From Fundamentals to Advanced Applications*.
 
 (check-02)=
 ## Before you move on

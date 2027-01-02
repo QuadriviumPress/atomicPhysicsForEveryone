@@ -24,6 +24,8 @@ Begin with [Introduction to Atoms and Light](chapters/ch-01-introduction-to-atom
 Read the learning goals first. After each chapter, try the Problems and
 return to the goals to see which ideas you can explain in your own words.
 
+**Worked examples** · [Reading a spectral line](chapters/ch-02-natural-light.md#worked-02) · [A moving light source](chapters/ch-04-atoms-in-motion.md#worked-04) · [Counting magnetic sublevels](chapters/ch-07-angular-momentum.md#worked-07)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

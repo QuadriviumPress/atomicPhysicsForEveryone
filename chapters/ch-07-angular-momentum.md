@@ -5,7 +5,7 @@ label: ch-7
 doi: 10.1007/978-3-031-69507-0_7
 ---
 
-[Learning goals](#study-check-07-learning) · [Problems](#review-07-problems) · [Before you move on](#check-07)
+[Learning goals](#study-check-07-learning) · [Problems](#review-07-problems) · [Counting magnetic sublevels](#worked-07) · [Before you move on](#check-07)
 
 ```{admonition} How many magnetic quantum numbers correspond to orbital angular momentum quantum number two?
 :class: dropdown qp-review qp-chapter
@@ -468,6 +468,27 @@ Hint: There will be a different set of *F* values for each *J* value.
 [^3]: I, personally, like using cones. But, as long as you understand the concepts, it doesn’t matter which version you use.
 [^4]: (a) 3; (b) 5; (c) $3\times 5=15$; (d) 1, 2, or 3; (e) 3, 5, or 7; (f) 15.
 [^5]: Because the photon has no mass, the math, interestingly, forbids a z-component of 0.
+
+(worked-07)=
+## Counting magnetic sublevels
+
+**Quick reference** — For angular momentum $j$, the projection quantum number runs from $-j$ to $j$ in steps of one.
+
+```{admonition} Worked example
+**Problem** — How many projections are possible for $j=3/2$?
+
+**Strategy** — List both endpoints and every allowed value between them.
+
+**Solution** — The list is $-3/2,-1/2,1/2,3/2$. There are four projections.
+
+**Check** — The count agrees with $2j+1=4$.
+```
+
+```{warning} Common mistake
+Half-integer projections skip zero. Inserting zero would change the step size.
+```
+
+**Explore further** — See [angular momentum measurements](https://quadriviumpress.com/quantumMechanics/ch-09-angular-momentum/) in *Quantum Mechanics*.
 
 (check-07)=
 ## Before you move on

@@ -5,7 +5,7 @@ label: ch-4
 doi: 10.1007/978-3-031-69507-0_4
 ---
 
-[Learning goals](#study-check-04-learning) · [Problems](#sec-4-8) · [Before you move on](#check-04)
+[Learning goals](#study-check-04-learning) · [Problems](#sec-4-8) · [A moving light source](#worked-04) · [Before you move on](#check-04)
 
 ```{admonition} What happens to Doppler broadening as a gas gets hotter?
 :class: dropdown qp-review qp-chapter
@@ -471,6 +471,27 @@ Use the data graphed in Fig. [](#fig-4-8) to estimate the wavelengths of those l
 [^5]: Image and data are from the Sloan Digital Sky Survey. Funding for the Sloan Digital Sky Survey (SDSS) has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Aeronautics and Space Administration, the National Science Foundation, the U.S. Department of Energy, the Japanese Monbukagakusho, and the Max Planck Society. The SDSS Web site is http://www.sdss.org/.
 
     The SDSS is managed by the Astrophysical Research Consortium (ARC) for the Participating Institutions. The Participating Institutions are The University of Chicago, Fermilab, the Institute for Advanced Study, the Japan Participation Group, The Johns Hopkins University, Los Alamos National Laboratory, the Max-Planck-Institute for Astronomy (MPIA), the Max-Planck-Institute for Astrophysics (MPA), New Mexico State University, University of Pittsburgh, Princeton University, the United States Naval Observatory, and the University of Washington.
+
+(worked-04)=
+## A moving light source
+
+**Quick reference** — For radial speeds much smaller than $c$, $\Delta\lambda/\lambda_0\approx v/c$, with recession positive.
+
+```{admonition} Worked example
+**Problem** — A source recedes at 30 km/s. How far does a 500 nm line shift?
+
+**Strategy** — Compare the radial speed with light speed in the same units.
+
+**Solution** — The ratio is $30/300000=10^{-4}$. The shift is $+0.050$ nm, giving 500.050 nm.
+
+**Check** — The wavelength increases, as expected for recession.
+```
+
+```{warning} Common mistake
+A transverse speed does not belong in the first-order radial shift. Use only the component along the line of sight.
+```
+
+**Explore further** — See [relativistic Doppler shifts](https://quadriviumpress.com/modernPhysics/ch-02-special-relativity/) in *Modern Physics*.
 
 (check-04)=
 ## Before you move on
