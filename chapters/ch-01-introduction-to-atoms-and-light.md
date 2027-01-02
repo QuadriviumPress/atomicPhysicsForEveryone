@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-introduction-to-atoms-and-light.pdf
+    title: Download chapter PDF
+    static: true
 title: 1. Introduction to Atoms and Light
 short_title: "Ch. 1 — Atoms and Light"
 label: ch-1

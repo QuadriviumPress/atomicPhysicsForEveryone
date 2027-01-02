@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-saturated-absorption-spectroscopy.pdf
+    title: Download chapter PDF
+    static: true
 title: 5. Saturated Absorption Spectroscopy
 short_title: "Ch. 5 — Sat. Absorption"
 label: ch-5

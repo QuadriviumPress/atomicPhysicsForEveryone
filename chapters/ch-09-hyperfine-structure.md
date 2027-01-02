@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-hyperfine-structure.pdf
+    title: Download chapter PDF
+    static: true
 title: 9. Hyperfine Structure
 short_title: "Ch. 9 — Hyperfine Structure"
 label: ch-9

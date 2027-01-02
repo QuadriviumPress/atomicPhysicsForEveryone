@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-quantum-mechanics-vs-classical-physics.pdf
+    title: Download chapter PDF
+    static: true
 title: 6. Quantum Mechanics vs. Classical Physics
 short_title: "Ch. 6 — QM vs. Classical"
 label: ch-6

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-isotope-shifts-radioactive-decay-and-the-nuclear-forces.pdf
+    title: Download chapter PDF
+    static: true
 title: 10. Isotope Shifts, Radioactive Decay, and the Nuclear Forces
 short_title: "Ch. 10 — Isotope Shifts"
 label: ch-10

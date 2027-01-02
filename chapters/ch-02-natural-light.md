@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-natural-light.pdf
+    title: Download chapter PDF
+    static: true
 title: "2. “Natural Light”"
 short_title: "Ch. 2 — Natural Light"
 label: ch-2

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-angular-momentum.pdf
+    title: Download chapter PDF
+    static: true
 title: 7. Angular Momentum
 short_title: "Ch. 7 — Angular Momentum"
 label: ch-7

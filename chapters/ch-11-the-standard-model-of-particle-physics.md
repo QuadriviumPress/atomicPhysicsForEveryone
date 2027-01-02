@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11-the-standard-model-of-particle-physics.pdf
+    title: Download chapter PDF
+    static: true
 title: 11. The Standard Model of Particle Physics
 short_title: "Ch. 11 — Standard Model"
 label: ch-11

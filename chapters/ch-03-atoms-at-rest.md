@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-atoms-at-rest.pdf
+    title: Download chapter PDF
+    static: true
 title: 3. Atoms at Rest
 short_title: "Ch. 3 — Atoms at Rest"
 label: ch-3

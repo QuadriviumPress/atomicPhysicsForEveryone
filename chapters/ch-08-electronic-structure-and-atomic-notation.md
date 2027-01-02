@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-electronic-structure-and-atomic-notation.pdf
+    title: Download chapter PDF
+    static: true
 title: 8. Electronic Structure and Atomic Notation
 short_title: "Ch. 8 — Electronic Structure"
 label: ch-8

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-atoms-in-motion.pdf
+    title: Download chapter PDF
+    static: true
 title: 4. Atoms in Motion
 short_title: "Ch. 4 — Atoms in Motion"
 label: ch-4
