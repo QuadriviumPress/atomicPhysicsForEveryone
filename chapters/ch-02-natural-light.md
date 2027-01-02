@@ -5,7 +5,7 @@ label: ch-2
 doi: 10.1007/978-3-031-69507-0_2
 ---
 
-[Problems](#review-02-problems)
+[Learning goals](#study-check-02-learning) · [Problems](#review-02-problems) · [Before you move on](#check-02)
 
 ```{admonition} Does a prism create the frequencies in white light?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore how light from sources such as the sun or a lamp can
 
 **Keywords:** Spectrum · Blackbody radiation · Diffraction · Refraction · Gratings · Absorption spectroscopy · Spectral analysis
 
+(study-check-02-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -386,3 +387,10 @@ Requires calculus.
 [^5]: Spectral radiant exitance is the radiant flux *emitted* by a surface per unit area per unit wavelength. Spectral irradiance is the radiant flux *received* by a surface per unit area per unit wavelength. You can think of spectral radiant exitance as what leaves the sun and spectral irradiance as what hits the earth.
 
 [^6]: In python, you can use the code scipy.optimize.fmin from the scipy library. The code only finds the minimum, so you would multiply the spectral radiant exitance formula by -1 first. In Mathematica, the function is FindMaximum.
+
+(check-02)=
+## Before you move on
+
+How could you distinguish a hot filament from a discharge lamp by its spectrum alone?
+
+Next · [3. Atoms at Rest](ch-03-atoms-at-rest.md)

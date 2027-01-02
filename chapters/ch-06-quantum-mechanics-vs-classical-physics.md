@@ -5,7 +5,7 @@ label: ch-6
 doi: 10.1007/978-3-031-69507-0_6
 ---
 
-[Problems](#review-06-problems)
+[Learning goals](#study-check-06-learning) · [Problems](#review-06-problems) · [Before you move on](#check-06)
 
 ```{admonition} Can an electron in a stationary bound state have nonzero kinetic energy?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore the differences between quantum mechanics and classi
 
 **Keywords:** Quantum states, Observables, Compatible observables, Incompatible observables, Uncertainty principle, Superposition, Harmonic oscillator, Basis sets completeness, Energy basis
 
+(study-check-06-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -433,3 +434,10 @@ Crossword puzzle with quantum mechanics terms from this chapter
 [^4]: For completeness (again ☺), position and momentum are, mathematically, a bit harder to deal with since their measured values are continuous and not discrete like energy. The idea we explored is the same, but instead of the summation in Eq. [](#eq-6-1) we would have an integral. As such, we would state something like, “There is a 25% probability we would find the particle between $x=0.100\,\text{nm}$ and $x=0.102\,\text{nm}$”. This is a minor detail, but one I wanted to include a footnote for those who have taken some more advanced math.
 [^5]: For the advanced reader, the next two equations should technically be integrals since momentum and position have a continuous range of possible values, unlike energy that has discrete values.
 [^6]: And I learned a lot by doing so.
+
+(check-06)=
+## Before you move on
+
+What experimental prediction changes when you treat an electron as a wave?
+
+Next · [7. Angular Momentum](ch-07-angular-momentum.md)

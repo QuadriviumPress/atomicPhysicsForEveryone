@@ -5,7 +5,7 @@ label: ch-10
 doi: 10.1007/978-3-031-69507-0_10
 ---
 
-[Problems](#sec-10-7)
+[Learning goals](#study-check-10-learning) · [Problems](#sec-10-7) · [Before you move on](#check-10)
 
 ```{admonition} Why can isotopes have slightly different transition frequencies despite identical nuclear charge?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore the nucleus, focusing on how the number of neutrons 
 
 **Keywords:** Isotope shifts, Normal mass shift, Radioactive decay, Half-life, Nuclear forces, Strong nuclear force, Weak nuclear force, Nuclear shell model
 
+(study-check-10-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -668,3 +669,10 @@ Equation [](#eq-10-12) is the formula most everyone uses for radioactive decay. 
 [^15]: Germanium-71 decays via electron capture, which is facilitated by the weak nuclear force.
 
 [^16]: It is not constant, but we have ways to calibrate how the ratio has changed over time and varied geographically.
+
+(check-10)=
+## Before you move on
+
+How might a change in nuclear mass affect a spectral line even if the charge stays fixed?
+
+Next · [11. The Standard Model of Particle Physics](ch-11-the-standard-model-of-particle-physics.md)

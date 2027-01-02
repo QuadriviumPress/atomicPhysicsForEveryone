@@ -5,7 +5,7 @@ label: ch-11
 doi: 10.1007/978-3-031-69507-0_11
 ---
 
-[Problems](#sec-11-7)
+[Learning goals](#study-check-11-learning) · [Problems](#sec-11-7) · [Before you move on](#check-11)
 
 ```{admonition} How do the valence quarks of a proton and neutron differ?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore the fascinating world of particle physics and the St
 
 **Keywords:** Quantum field theory, Standard model of particle physics, Quantum electrodynamics, Quantum chromodynamics, Antimatter, Particle physics, Vacuum fluctuations, Feynman diagrams, Beyond the standard model
 
+(study-check-11-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -407,3 +408,8 @@ The Tevatron was a particle accelerator at Fermi National Accelerator Laboratory
 [^11]: For completeness, there are other ways to think about this extra mass. Some physicists prefer to use something called binding energy or simply “fluctuations of the field” to account for the extra mass. All of these ideas are mathematically correct. I have found that virtual particles are a very accessible way for first-time learners to think about the world of the super small. They will also be helpful when we get to force carriers, which are virtual particles, in the next section.
 [^12]: Some physicists like to rotate their Feynman diagrams so that time goes left to right instead of bottom to top.
 [^13]: Some of these names are odd, but it was the 1960s and 1970s $\dots$.
+
+(check-11)=
+## Before you move on
+
+Choose one particle and identify the interactions in which it participates.

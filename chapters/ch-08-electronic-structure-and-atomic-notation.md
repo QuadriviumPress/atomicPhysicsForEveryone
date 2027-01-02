@@ -5,7 +5,7 @@ label: ch-8
 doi: 10.1007/978-3-031-69507-0_8
 ---
 
-[Problems](#sec-8-6)
+[Learning goals](#study-check-08-learning) · [Problems](#sec-8-6) · [Before you move on](#check-08)
 
 ```{admonition} What does the leading number in the orbital label 3p specify?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore the fundamental principles governing the electronic 
 
 **Keywords:** Energy level spacings, Coulomb interaction, Electron shells, Electronic configuration, Term symbols, Fermions, Bosons, Pauli exclusion principle
 
+(study-check-08-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -423,3 +424,10 @@ In Sect. [](#sec-8-3) when exploring oxygen, we had the sentence, “This design
 [^10]: Named after Indian physicist Satyendra Nath Bose and German born physicist Albert Einstein.
 
 [^11]: ${ }^{1}\text{S}_{0}$.
+
+(check-08)=
+## Before you move on
+
+What distinguishes two electrons in the same spatial orbital?
+
+Next · [9. Hyperfine Structure](ch-09-hyperfine-structure.md)

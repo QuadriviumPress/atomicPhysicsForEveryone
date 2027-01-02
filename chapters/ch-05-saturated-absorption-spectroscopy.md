@@ -5,7 +5,7 @@ label: ch-5
 doi: 10.1007/978-3-031-69507-0_5
 ---
 
-[Problems](#sec-5-7)
+[Learning goals](#study-check-05-learning) · [Problems](#sec-5-7) · [Before you move on](#check-05)
 
 ```{admonition} Why use counterpropagating beams in saturated absorption spectroscopy?
 :class: dropdown qp-review qp-chapter
@@ -17,6 +17,7 @@ At line center both beams can address the same atoms with nearly zero axial velo
 
 In this chapter, we explore the clever spectroscopy technique known as saturated absorption spectroscopy. This technique is used to remove Doppler profiles from spectroscopic signals. We will learn how saturated absorption spectroscopy works, including the roles of probe and pump beams, and the resulting spectral features. Additionally, we will examine the artifacts, specifically crossover features (*V*, $\Lambda$, and *X* crossovers), that may appear due to this technique and understand the conditions under which they occur. Practical examples using various atoms, advanced techniques for achieving crossover-free spectroscopy, and potential issues are also discussed.
 
+(study-check-05-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -548,3 +549,10 @@ Answer the questions in Sect. [](#sec-5-6).
 [^9]: Just to be clear, that 3/2 is not the fraction equivalent to 1.5. It is meant to convey “a *V* crossover where the two excited states are $J'=3$ and $J'=2$.”
 
 [^10]: Assuming the atoms are a solid at room temperature. For gaseous molecules, the oven is replaced with a discharge to dissociate the molecules into atoms.
+
+(check-05)=
+## Before you move on
+
+Which atoms interact with both counterpropagating beams at line center?
+
+Next · [6. Quantum Mechanics vs. Classical Physics](ch-06-quantum-mechanics-vs-classical-physics.md)

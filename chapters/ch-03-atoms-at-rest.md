@@ -5,7 +5,7 @@ label: ch-3
 doi: 10.1007/978-3-031-69507-0_3
 ---
 
-[Problems](#sec-3-7)
+[Learning goals](#study-check-03-learning) · [Problems](#sec-3-7) · [Before you move on](#check-03)
 
 ```{admonition} What sets the frequency of a photon emitted in an atomic transition?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we consider the factors that lead to complexity in atomic lines
 
 **Keywords:** Natural linewidth, Excited state lifetime, Scattering rate, Saturation, Power broadening, Atomic resonance, Selection rules, Spectral features
 
+(study-check-03-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -535,3 +536,10 @@ The transition we are interested in is shown in Fig. [](#fig-3-12). There are tw
 [^7]: All barium atoms have 56 protons in the nucleus. Neutron number can vary from about 58–97! We call a particular barium atom, for example an atom with 56 protons and 79 neutrons, an isotope of barium. Isotopes are explored in Chap. [](#ch-10).
 [^8]: There are atoms with ground state hyperfine splitting; barium-135 is just not one of those atoms.
 [^9]: We only need this rule for the moment. A full list of the rules that need to be satisfied for an electron to transition between two atomic states is given in Appendix C.
+
+(check-03)=
+## Before you move on
+
+Why can a stationary atom emit a line with a finite width?
+
+Next · [4. Atoms in Motion](ch-04-atoms-in-motion.md)

@@ -5,7 +5,7 @@ label: ch-9
 doi: 10.1007/978-3-031-69507-0_9
 ---
 
-[Problems](#sec-9-8)
+[Learning goals](#study-check-09-learning) · [Problems](#sec-9-8) · [Before you move on](#check-09)
 
 ```{admonition} Which angular momenta couple to produce magnetic hyperfine splitting?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore hyperfine structure, which occurs in atoms with a nu
 
 **Keywords:** Hyperfine structure, Nuclear spin, Magnetic dipole hyperfine constant, Electric quadrupole hyperfine constant, Hyperfine splitting, Hyperfine levels, Hyperfine transition amplitudes
 
+(study-check-09-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -455,3 +456,10 @@ A Grotrian diagram for a transition in sodium-23
 [^8]: Ground state citation: Reference [2]. ${ }^{8}\text{P}_{5/2}$ and ${ }^{8}\text{P}_{7/2}$ citation: Reference [3]. ${ }^{8}\text{P}_{9/2}$ citation: Reference [4].
 
 [^9]: You should, of course, do an internet search for “parity physics” if you’d like to learn more.
+
+(check-09)=
+## Before you move on
+
+Which angular momenta combine to produce hyperfine structure?
+
+Next · [10. Isotope Shifts, Radioactive Decay, and the Nuclear Forces](ch-10-isotope-shifts-radioactive-decay-and-the-nuclear-forces.md)

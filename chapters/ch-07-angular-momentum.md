@@ -5,7 +5,7 @@ label: ch-7
 doi: 10.1007/978-3-031-69507-0_7
 ---
 
-[Problems](#review-07-problems)
+[Learning goals](#study-check-07-learning) · [Problems](#review-07-problems) · [Before you move on](#check-07)
 
 ```{admonition} How many magnetic quantum numbers correspond to orbital angular momentum quantum number two?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore angular momentum, a key concept in quantum mechanics
 
 **Keywords:** Quantum numbers, Angular momentum, Orbital angular momentum, Magnitude projection, Spin, Intrinsic angular momentum, Electronic angular momentum, Adding quantum mechanical angular momentum, Fine structure, Fine structure splitting
 
+(study-check-07-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -467,3 +468,10 @@ Hint: There will be a different set of *F* values for each *J* value.
 [^3]: I, personally, like using cones. But, as long as you understand the concepts, it doesn’t matter which version you use.
 [^4]: (a) 3; (b) 5; (c) $3\times 5=15$; (d) 1, 2, or 3; (e) 3, 5, or 7; (f) 15.
 [^5]: Because the photon has no mass, the math, interestingly, forbids a z-component of 0.
+
+(check-07)=
+## Before you move on
+
+How many projections are possible for angular momentum with quantum number 2?
+
+Next · [8. Electronic Structure and Atomic Notation](ch-08-electronic-structure-and-atomic-notation.md)

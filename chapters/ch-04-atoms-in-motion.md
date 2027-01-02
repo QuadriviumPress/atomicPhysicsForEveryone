@@ -5,7 +5,7 @@ label: ch-4
 doi: 10.1007/978-3-031-69507-0_4
 ---
 
-[Problems](#sec-4-8)
+[Learning goals](#study-check-04-learning) · [Problems](#sec-4-8) · [Before you move on](#check-04)
 
 ```{admonition} What happens to Doppler broadening as a gas gets hotter?
 :class: dropdown qp-review qp-chapter
@@ -19,6 +19,7 @@ In this chapter, we explore how motion can affect the perceived frequency of wav
 
 **Keywords:** Doppler effect, Doppler shift, Doppler width, Doppler profile, Maxwell-Boltzmann velocity distribution, Transmission and absorption plots
 
+(study-check-04-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -470,3 +471,10 @@ Use the data graphed in Fig. [](#fig-4-8) to estimate the wavelengths of those l
 [^5]: Image and data are from the Sloan Digital Sky Survey. Funding for the Sloan Digital Sky Survey (SDSS) has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Aeronautics and Space Administration, the National Science Foundation, the U.S. Department of Energy, the Japanese Monbukagakusho, and the Max Planck Society. The SDSS Web site is http://www.sdss.org/.
 
     The SDSS is managed by the Astrophysical Research Consortium (ARC) for the Participating Institutions. The Participating Institutions are The University of Chicago, Fermilab, the Institute for Advanced Study, the Japan Participation Group, The Johns Hopkins University, Los Alamos National Laboratory, the Max-Planck-Institute for Astronomy (MPIA), the Max-Planck-Institute for Astrophysics (MPA), New Mexico State University, University of Pittsburgh, Princeton University, the United States Naval Observatory, and the University of Washington.
+
+(check-04)=
+## Before you move on
+
+Sketch how the spectrum changes when every atom moves toward the detector at the same speed.
+
+Next · [5. Saturated Absorption Spectroscopy](ch-05-saturated-absorption-spectroscopy.md)

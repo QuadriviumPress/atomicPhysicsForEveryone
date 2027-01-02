@@ -5,7 +5,7 @@ label: ch-1
 doi: 10.1007/978-3-031-69507-0_1
 ---
 
-[Problems](#review-01-problems)
+[Learning goals](#study-check-01-learning) · [Problems](#review-01-problems) · [Before you move on](#check-01)
 
 ```{admonition} Why can a spectrum help identify an element?
 :class: dropdown qp-review qp-chapter
@@ -17,6 +17,7 @@ Each element has characteristic energy differences that produce a distinctive pa
 
 In this chapter, we explore the nature of light and atoms, focusing on their dual nature as both particles and waves. We examine why atoms have discrete energy levels and how only certain frequencies of light can excite electrons within these atoms. Through this exploration, we will understand the relationship between light’s frequency, wavelength, and photon energy. We also explore key concepts such as wave interference and the historical experiments that shaped our understanding of quantum mechanics. Most importantly, this chapter emphasizes the scientific method, encouraging continual questioning of ideas, understanding, theories, and results to uncover the fundamental nature of the universe.
 
+(study-check-01-learning)=
 ## Learning Goals
 
 By the end of this chapter, you should be able to understand:
@@ -440,3 +441,10 @@ It isn’t only atomic physicists who use energy in weird units. Astronomers, nu
 [^12]: This is the speed of light in a vacuum. It is exactly $299,792,458\,\text{m/s}$.
 
 [^13]: Fun fact: the “s” stands for the German word “senkrecht”, which translates to perpendicular; the “p” stands for the German word “parallel”, which translates to parallel (that isn’t a misprint, the German word for parallel is parallel). I like to use “s” for skip and “p” for pass-through.
+
+(check-01)=
+## Before you move on
+
+How does a photon’s energy reveal the spacing between two atomic levels?
+
+Next · [2. “Natural Light”](ch-02-natural-light.md)

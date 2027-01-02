@@ -14,6 +14,10 @@ isotope shifts and nuclear forces, and the Standard Model of particle
 physics — with learning goals, worked examples, and end-of-chapter
 problems.
 
+## Who this book is for
+
+If you have studied introductory physics, start here to connect light spectra with the structure and motion of atoms. Familiarity with waves and algebra helps. The opening chapter introduces the mathematical tools used later.
+
 ## Start reading
 
 Begin with [Introduction to Atoms and Light](chapters/ch-01-introduction-to-atoms-and-light.md).
@@ -29,7 +33,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Glass bends different wavelengths by different amounts. The emerging rays separate into a spectrum because the refractive index varies with wavelength.
 
-[Review natural light](chapters/ch-02-natural-light.md)
+[Review prism dispersion](chapters/ch-02-natural-light.md#sec-2-1)
 ```
 
 ```{admonition} Why does a dilute gas of excited atoms emit distinct lines?
@@ -37,7 +41,7 @@ Glass bends different wavelengths by different amounts. The emerging rays separa
 
 Electrons can occupy discrete energy levels. Each emitted photon carries the energy difference between two allowed levels.
 
-[Review atoms at rest](chapters/ch-03-atoms-at-rest.md)
+[Review discharge spectra](chapters/ch-02-natural-light.md#sec-2-3)
 ```
 
 ```{admonition} How does a gas moving toward you shift a visible emission line?
@@ -45,7 +49,7 @@ Electrons can occupy discrete energy levels. Each emitted photon carries the ene
 
 Successive wave crests arrive closer together. The observed frequency increases and the wavelength shifts toward the blue.
 
-[Review atoms in motion](chapters/ch-04-atoms-in-motion.md)
+[Review the Doppler effect](chapters/ch-04-atoms-in-motion.md#sec-4-1)
 ```
 
 ## Contents
